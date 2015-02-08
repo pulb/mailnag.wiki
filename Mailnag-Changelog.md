@@ -14,9 +14,9 @@
 * Misc other fixes and improvements
 * Updated translations
 
-IMPORTANT NOTES FOR PACKAGERS:
-Please note that GNOME-Keyring and Networkmanager 
-are now optional dependencies and the httplib2 dependency 
+IMPORTANT NOTES FOR PACKAGERS:  
+Please note that GNOME-Keyring and Networkmanager  
+are now optional dependencies and the httplib2 dependency  
 is not required anymore.
 
 
