@@ -1,11 +1,11 @@
 ## Version 1.1.0 (2015-02-08):
-* GNOME Online Accounts integration 
+* GNOME Online Accounts integration  
   (via a plugin -> https://github.com/pulb/mailnag-goa-plugin)
-* Added support for platform-specific credential (login password) backends
+* Added support for platform-specific credential (login password) backends  
   (Configurable in the config file.  
   Supported options are currently "AUTO", "GNOME" and "NONE".)
 * The GNOME-Keyring dependency is optional now
-* Improved connectivity tests
+* Improved connectivity tests  
   (Configurable in the config file.  
   Supported options are "AUTO", "NETWORKMANAGER" and "PING".)
 * Shorter notification strings
